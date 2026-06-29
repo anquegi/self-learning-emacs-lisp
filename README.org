@@ -1,0 +1,40 @@
+#+title: Self Learning Emacs Lisp
+
+Nth try of Learning Emacs Lisp after being Doom Emacs my all use Editor.
+
+I will follow mainly three resources (pdf ebook):
+
+  - [[https://protesilaos.com/emacs/emacs-lisp-elements][Protesilaos' Emacs Lisp Elements]]
+  - [[https://github.com/caiorss/Emacs-Elisp-Programming][Caiorss' Emacs Elisp Programming]]
+  - [[https://github.com/chrisdone-archive/elisp-guide][Chris Done's Elisp Guide]]
+
+the Giraffe book (I get my printed exemplar):
+
+  - Writing GNU Emacs Extensions
+    by Bob Glickstein
+    
+And a Common Lisp Resource:
+(I Know that Common Lisp is no t exactly Common lisp, but except reader macros I think that I can achieve all this course)
+
+  https://cse.buffalo.edu/~shapiro/Commonlisp/
+
+  https://cse.buffalo.edu/~shapiro/Courses/CSE202/Notes/
+
+with 
+  
+And some YouTube resources:
+
+  https://www.youtube.com/@SystemCrafters
+  https://www.youtube.com/@mzamansky
+  https://www.youtube.com/@geolessel
+
+  
+* Motivations
+
+I want to be productive in Emacs Lisp to contribute to doom Emacs or even create my own package.
+I want to relearn using a lisp
+I want to use Emacs also for common daily scripts or tasks
+
+
+  
+
