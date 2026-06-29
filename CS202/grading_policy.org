@@ -1,0 +1,34 @@
+#+title: Grading Policy
+
+(adapted to begin on 29/6/2026)
+
+ There will be exercises to do at the end of each chapter. You will submit the exercises to me according to instructions I will provide in the Course Notes. If your exercises are not acceptable, I will send you email asking you to do some of the exercises again. When I accept your exercises for a given chapter, I will update the grade sheet, and you will be considered to have passed that chapter.
+
+You cannot pass any chapter until you have passed all previous chapters.
+
+Although I will try to give you feedback promptly, you should not expect feedback more often than once every few days---maybe only once a week. This is especially important as the end of the term approaches.
+
+The last time to submit exercises is 5:00 PM, Friday, December 8, 2000.
+
+Your grade will be determined by the highest numbered chapter you pass by the time the course ends, according to the following table.
+
+| Chapter | Grade | Chapter | Grade |
+|       9 | D     |      21 | B-    |
+|      14 | D+    |      24 | B     |
+|      16 | C-    |      26 | B+    |
+|      17 | C     |      28 | A-    |
+|      18 | C+    |      29 | A     |
+
+You can always see how far I think you have progressed by going to the on-line grade sheet. If you think that my records are inaccurate, it is very important that you send me email about it immediately.
+
+Here's a schedule that has worked for previous versions of this class (modified for this year's calendar). But if you can go faster, especially in the beginning, all the better. As the semester progresses, the exercises will get harder, and you'll have more to do in your other classes.
+
+| By    | Do through Chapter | By    | Do through Chapter |
+| 7/5   |                  4 | 8/22  |                 18 |
+| 7/17  |                  8 | 8/29  |                 21 |
+| 7/24  |                 11 | 9/5   |                 24 |
+| 8/1   |                 14 | 9/12  |                 26 |
+| 8/8   |                 16 | 9/19  |                 28 |
+| 8/15  |                 17 | 10/3  |                 29 |
+
+next

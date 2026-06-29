@@ -1,0 +1,5 @@
+#+title: Academic Integrity Policy
+
+All work submitted for this course is expected to be solely that of the student submitting it. See the general policy on Academic Integrity. If you have any questions or problems on course material, consult the instructor, no one else.
+
+[[file:preface.org][next]]
